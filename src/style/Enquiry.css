@@ -1,0 +1,99 @@
+.custom-table thead > tr > th {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+.ant-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.gradient-btn1,
+.gradient-prev1,
+.gradient-week1,
+.gradient-month1 {
+  background-color: rgba(52, 152, 219, 0.75) !important;
+}
+
+.gradient-btn1,
+.gradient-prev1,
+.gradient-week1,
+.gradient-month1 {
+  background-size: 200% auto;
+  background-position: left center;
+  color: rgb(255, 255, 255) !important;
+  border: none;
+  width: 120px;
+  height: 40px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-position 0.6s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.gradient-btn1:hover,
+.gradient-prev1:hover,
+.gradient-week1:hover,
+.gradient-month1:hover {
+  background-position: right center;
+  color: black !important;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.8);
+  border: 3px solid rgb(255, 255, 255) !important;
+}
+
+.gradient-button1 {
+  border: none;
+  height: 45px;
+  width: 150px;
+  font-weight: bold;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.gradient-button1.assign1 {
+  background: linear-gradient(45deg, rgba(52, 152, 219, 0.75));
+}
+
+.gradient-button1.assign1:hover {
+  background: linear-gradient(45deg) !important;
+  color: rgba(52, 152, 219, 0.75) !important;
+  border: 2px solid rgba(52, 152, 219, 0.75) !important;
+  font-weight: bold;
+}
+
+.gradient-button1.book1 {
+  background-color: rgba(52, 152, 219, 0.75) !important;
+}
+
+.gradient-button1.book1:hover {
+  background-color: #fff !important;
+  color: rgba(52, 152, 219, 0.75) !important;
+  border: 2px solid rgba(52, 152, 219, 0.75) !important;
+  font-weight: bold;
+}
+
+.custom-export-btn1 {
+  background-color: rgba(52, 152, 219, 0.75) !important;
+  border: none;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff !important;
+}
+
+.custom-export-btn1:hover {
+  background: linear-gradient(45deg, #ffffff);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  color: black !important;
+}

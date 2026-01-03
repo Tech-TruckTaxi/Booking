@@ -1,0 +1,14 @@
+/* #DA_Button{
+    background-color: #4caf50;
+    color: #fff;
+    margin-bottom: 8;
+    font-weight: bold;
+} */
+
+#buttons{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

@@ -1,0 +1,56 @@
+.custom-range-picker .ant-picker-input>input {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.Attach_Add_but {
+  height: 45px;
+  width: 100px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(to right, #a9845a, #664f35);
+  color: white;
+  border: none;
+}
+
+.Attach_Add_but:hover {
+  background: linear-gradient(to right, #664f35, #a9845a) !important;
+  color: black !important;
+  border: 3px solid black !important;
+  transition: 0.5s;
+}
+
+
+/* buttons */
+
+
+.gradient-btn4,
+.gradient-prev4,
+.gradient-week4,
+.gradient-month4 {
+  --start-color: #a9845a;
+  --end-color: #664f35;
+
+  background: linear-gradient(to right, var(--start-color), var(--end-color));
+  background-size: 200% auto;
+  background-position: left center;
+  color: white;
+  border: none;
+  width: 120px;
+  height: 40px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-position 0.6s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+.gradient-btn4:hover,
+.gradient-prev4:hover,
+.gradient-week4:hover,
+.gradient-month4:hover {
+  background-position: right center;
+  background: linear-gradient(to right, var(--end-color), var(--start-color)) !important;
+  color: black !important;
+}

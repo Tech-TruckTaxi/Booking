@@ -1,0 +1,70 @@
+.custom-table thead {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.ant-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.gradient-btn,
+.gradient-prev,
+.gradient-week,
+.gradient-month {
+  background-color: rgba(52, 152, 219, 0.75);
+  background-size: 200% auto;
+  background-position: left center;
+  color: #ffffff;
+  border: none;
+  width: 120px;
+  height: 40px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-position 0.6s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.gradient-btn:hover,
+.gradient-prev:hover,
+.gradient-week:hover,
+.gradient-month:hover {
+  background-position: right center;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.8);
+  border: 3px solid #928b8b !important;
+}
+
+.gradient-btn,
+.gradient-prev,
+.gradient-week,
+.gradient-month {
+  background-image: linear-gradient(
+    to right,
+    var(--start-color),
+    var(--end-color)
+  ) !important;
+}
+
+
+.custom-export-btn2 {
+  background: linear-gradient(to right, rgba(52, 152, 219, 0.75));
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.custom-search-complete .ant-btn {
+  font-size: 20px;
+  background-color: rgba(52, 152, 219, 0.75);
+}
+
+.range {
+  font-size: 18px;
+  font-weight: bold;
+}

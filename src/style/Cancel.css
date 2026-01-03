@@ -1,0 +1,107 @@
+.custom-table thead>tr>th {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+.ant-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+
+.gradient-btn2,
+.gradient-prev2,
+.gradient-week2,
+.gradient-month2 {
+    background-color: rgba(52, 152, 219, 0.75);
+    background-size: 200% auto;
+    background-position: left center;
+    color: white;
+    border: none;
+    width: 120px;
+    height: 40px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-position 0.6s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.gradient-btn2:hover,
+.gradient-prev2:hover,
+.gradient-week2:hover,
+.gradient-month2:hover {
+    background-position: right center;
+    color: #ffffff !important;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.8);
+    border: 3px solid rgb(255, 255, 255) !important;
+}
+
+
+
+.gradient-btn2,
+.gradient-prev2,
+.gradient-week2,
+.gradient-month2 {
+    background-image: linear-gradient(to right, var(--start-color), var(--end-color)) !important;
+}
+
+
+/* search Export */
+
+.custom-export-btn {
+    background-color: rgba(52, 152, 219, 0.75);
+    color: white !important;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.custom-export-btn:hover {
+    background: linear-gradient(to left, #f5ff6775, #ff4b2b);
+    color: black;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Base shared styles */
+.button-gradient1 {
+    height: 45px;
+    width: 150px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    letter-spacing: 1px;
+    background-size: 200% 100%;
+    background-position: right;
+    transition: background-position 0.4s ease-in-out, transform 0.2s, box-shadow 0.3s ease;
+}
+
+.btn-assign-orange1 {
+    background-color: rgba(52, 152, 219, 0.75);
+}
+
+.btn-assign-orange1:hover {
+    background-position: left;
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+}
+
+.btn-book-blue1 {
+    background-color: rgba(52, 152, 219, 0.75);
+}
+
+.btn-book-blue1:hover {
+    background-position: left;
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+}

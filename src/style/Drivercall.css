@@ -1,0 +1,15 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.gradient-modal .ant-modal-content {
+  background: rgb(137, 67, 154) ;
+  border-radius: 12px; 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.gradient-modal .ant-modal-body {
+  background: transparent;
+  padding: 10px;
+}

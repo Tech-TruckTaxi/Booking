@@ -1,0 +1,23 @@
+.custom-select .ant-select-selector {
+    height: 60px !important;
+    font-size: 18px !important;
+    display: flex;
+    align-items: center;
+}
+
+.custom-select .ant-select-item {
+    font-size: 18px !important;
+}
+
+.custom-picker .ant-picker-input input {
+    font-size: 18px !important;
+}
+
+.custom-picker .ant-picker {
+    height: 60px !important;
+    font-size: 18px !important;
+}
+
+.custom-picker .ant-picker-dropdown {
+    font-size: 18px !important;
+}
