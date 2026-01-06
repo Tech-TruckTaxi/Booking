@@ -1,14 +1,15 @@
 import { Button, Row, Col, Card } from "antd";
 import { useNavigate, useLocation, Outlet } from "react-router-dom";
 import type { CSSProperties } from "react";
-
+const GRADIENT =
+  "linear-gradient(to right, #89439a 0%, #d38ae7ff 100%)";
 const tabOptions = [
-  { key: "add", label: "Add", color: "rgb(3, 99, 99)" },
-  { key: "new", label: "New", color: "rgb(255, 122, 5)" },
-  { key: "live", label: "Live", color: "#3498db" },
-  { key: "completed", label: "Completed", color: "#95a5a6" },
-  { key: "enquiry", label: "Enquiry", color: "#9b59b6" },
-  { key: "cancel", label: "Cancel", color: "#d00000" },
+  { key: "add", label: "Add", color: "#89439a", },
+  { key: "new", label: "New", color: "#8a5d96ff" },
+  { key: "live", label: "Live", color: "#84648bff" },
+  { key: "completed", label: "Completed", color: "#82618aff" },
+  { key: "enquiry", label: "Enquiry", color: "#9977a1ff" },
+  { key: "cancel", label: "Cancel", color: "#967d9cff" },
 ];
 
 const highlightColor = "#ced4da";
@@ -41,7 +42,8 @@ const BookingTabs: React.FC = () => {
                   onClick={() => navigate(`/booking/${tab.key}`)}
                   style={{
                     ...buttonStyle,
-                    backgroundColor: tab.color,
+                    // backgroundColor: tab.color,
+                    background: GRADIENT,
                     color: "#fff",
                     border: "none",
                     margin: "10px",

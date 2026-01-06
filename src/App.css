@@ -37,15 +37,43 @@
   }
 }
 
-
 body {
-  user-select: none;         
-  -webkit-user-select: none; 
-  -moz-user-select: none;    
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
 }
 
-html, body {
+html,
+body {
   -webkit-touch-callout: none;
 }
 
+.table-row-light {
+  background-color: #eee;
+}
+.table-row-dark {
+  background-color: #d6d6d6;
+}
 
+.table-row-light td.ant-table-cell-fix-left {
+  background-color: #eee !important;
+}
+
+.table-row-dark td.ant-table-cell-fix-left {
+  background-color: #d6d6d6 !important;
+}
+
+th.ant-table-cell {
+  background: rgb(136, 67, 153) !important;
+  color: rgb(255 255 255 / 88%) !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #9e9e9e !important;
+  color: white;
+}
+
+li.ant-menu-item.ant-menu-item-selected {
+  background: #fafafa !important;
+  color: #000;
+}

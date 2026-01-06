@@ -16,7 +16,7 @@ const ResponsiveDiv = styled.div`
 `;
 
 const inputStyle = {
-  height: "50px",
+  height: "35px",
   fontSize: "16px",
   borderRadius: "8px",
   borderColor: "#d9d9d9",
@@ -25,7 +25,7 @@ const inputStyle = {
 
 const selectStyle = {
   width: "100%",
-  height: "50px",
+  height: "35px",
   fontSize: "18px",
   borderRadius: "8px",
 };
@@ -34,15 +34,15 @@ const FormContainer = styled(Form)`
   display: flex;
   flex-direction: column;
   height: auto;
-  width: 55%;
+  width: 45%;
 `;
 
 const FareEstimateContainer = styled.div`
   width: 20%;
+  height: 65%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  height: 75%;
   background-color: #fff;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -71,14 +71,14 @@ const Footer = styled.div`
   text-align: center;
   padding: 12px 16px;
   font-weight: bold;
-  margin-top: 23px;
+  // margin-top: 23px;
    border-radius: 0 0 8px 8px;
 `;
 
 const BookingHistoryContainer = styled.div`
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  // justify-content: space-between;
   gap: 16px;
   height: auto;
   width: auto;
@@ -191,7 +191,6 @@ const RefactoredBookingForm: React.FC = () => {
     <ResponsiveDiv>
       
       <FormContainer form={form} layout="vertical" onFinish={onFinish}>
-
         <Card
           style={{
             backgroundColor: 'rgb(137, 67, 154)',
@@ -201,7 +200,7 @@ const RefactoredBookingForm: React.FC = () => {
             height: "auto"
           }}
         >
-          <div style={{ fontSize: "26px", width: "auto", fontWeight: 600, color: "#fff", marginBottom: "24px", textAlign: "center", marginTop: "-30px" }}>
+          <div style={{ fontSize: "26px", width: "auto", fontWeight: 600, color: "#fff", textAlign: "center", marginTop: "-20px" }}>
             <h3>Add Booking</h3>
           </div>
 
@@ -353,7 +352,7 @@ const RefactoredBookingForm: React.FC = () => {
                 </Form.Item>
               </Col>
 
-              <Col span={24} style={{ textAlign: "center", marginTop: "20px" }}>
+              <Col span={24} style={{ textAlign: "center" }}>
                 <Space>
                   <Button
                     type="primary"
@@ -387,7 +386,7 @@ const RefactoredBookingForm: React.FC = () => {
             <h2>Fare Estimation</h2>
           </Header>
 
-          <Content style={{ padding: '24px 30px' }}>
+          <Content style={{ padding: '25px 20px' }}>
             <h2 style={{ marginBottom: '20px', color: '#89339C' }}>Meter Fare</h2>
 
             <div
@@ -398,7 +397,7 @@ const RefactoredBookingForm: React.FC = () => {
                 fontSize: '16px',
                 color: '#333',
                 lineHeight: 1.6,
-                gap: "26px",
+                gap: "15px",
                 textAlign: "left"
               }}
             >

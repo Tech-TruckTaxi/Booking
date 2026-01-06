@@ -463,13 +463,13 @@ const Cancel = () => {
     }
   };
 
-  const handleToDateChange = (date: dayjs.Dayjs | null) => {
-    if (date && fromDate && date.isSameOrAfter(fromDate)) {
-      setToDate(date);
-    } else if (!date) {
-      setToDate(today);
-    }
-  };
+  // const handleToDateChange = (date: dayjs.Dayjs | null) => {
+  //   if (date && fromDate && date.isSameOrAfter(fromDate)) {
+  //     setToDate(date);
+  //   } else if (!date) {
+  //     setToDate(today);
+  //   }
+  // };
 
   const handleToday = () => {
     setFromDate(today);
@@ -522,7 +522,7 @@ const Cancel = () => {
                 value={fromDate && toDate ? [fromDate, toDate] : null}
                 onChange={(dates) => {
                   handleFromDateChange(dates?.[0] || null);
-                  handleToDateChange(dates?.[1] || null);
+                  // handleToDateChange(dates?.[1] || null);
                 }}
               />
               <Button className="gradient-btn2" onClick={handleToday}>

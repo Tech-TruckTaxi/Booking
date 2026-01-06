@@ -118,13 +118,14 @@ const Menubar: React.FC<MenubarProps> = ({ collapsed, setCollapsed }) => {
     navigate("/login");
   };
 
-  const items = [
-    { key: "1", icon: <PieChartOutlined />, label: "Dashboard" },
-    { key: "2", icon: <Ticket size={19} />, label: "Booking" },
-    { key: "3", icon: <UserOutlined />, label: "Driver Attendance" },
-    { key: "4", icon: <PaperClipOutlined />, label: "Attachment Enquiry" },
-    { key: "5", icon: <CustomerServiceOutlined />, label: "Driver Call" },
-  ];
+const items = [
+  { key: "1", icon: <PieChartOutlined />, label: <strong>Dashboard</strong> },
+  { key: "2", icon: <Ticket size={19} />, label: <strong>Booking</strong> },
+  { key: "3", icon: <UserOutlined />, label: <strong>Driver Attendance</strong> },
+  { key: "4", icon: <PaperClipOutlined />, label: <strong>Attachment Enquiry</strong> },
+  { key: "5", icon: <CustomerServiceOutlined />, label: <strong>Driver Call</strong> },
+];
+
 
   return (
     <Sider
@@ -133,7 +134,7 @@ const Menubar: React.FC<MenubarProps> = ({ collapsed, setCollapsed }) => {
       theme="dark"
       trigger={null}
       collapsible
-      style={{ position: "fixed", height: "100vh", left: 0 }}
+      style={{ position: "fixed", height: "100vh", left: 0, background: '#884399' }}
     >
       <div style={{ height: 64, display: "flex", alignItems: "center" }}>
         <Button
@@ -147,6 +148,7 @@ const Menubar: React.FC<MenubarProps> = ({ collapsed, setCollapsed }) => {
       <Menu
         mode="inline"
         theme="dark"
+        style={{background:"#884399"}}
         inlineCollapsed={collapsed}
         items={items}
         onClick={handleMenuClick}

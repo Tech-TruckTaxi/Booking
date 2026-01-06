@@ -44,13 +44,13 @@ const Drivercall: React.FC<DailyCallProps> = ({ data }) => {
     }
   };
 
-  const handleToDateChange = (date: Dayjs | null) => {
-    if (date && fromDate && date.isSameOrAfter(fromDate)) {
-      setToDate(date);
-    } else if (!date) {
-      setToDate(today);
-    }
-  };
+  // const handleToDateChange = (date: Dayjs | null) => {
+  //   if (date && fromDate && date.isSameOrAfter(fromDate)) {
+  //     setToDate(date);
+  //   } else if (!date) {
+  //     setToDate(today);
+  //   }
+  // };
 
   const handleModalFinish = (values: any) => {
     console.log("Form Submitted:", values);
@@ -128,7 +128,7 @@ const Drivercall: React.FC<DailyCallProps> = ({ data }) => {
           />
           <DatePicker
             value={toDate}
-            onChange={handleToDateChange}
+            // onChange={handleToDateChange}
             format="YYYY-MM-DD"
             placeholder="To Date"
             disabledDate={(current) =>

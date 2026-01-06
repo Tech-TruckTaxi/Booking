@@ -5,7 +5,6 @@ import 'antd/dist/reset.css';
 import React from 'react';
 
 
-
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <BrowserRouter>
